@@ -24,12 +24,12 @@ tech_stack:
   - Deep Learning
 
 links:
-  - type: site
-    url: "https://surface-leakage-detection.github.io/"
-    label: "Website"
   - type: pdf
     url: https://ieeexplore.ieee.org/abstract/document/11730251
     label: "Paper"
+  - type: site
+    url: "https://surface-leakage-detection.github.io/"
+    label: "Website"
   - type: pdf
     url: uploads/multispectral_leak_detection_poster.pdf
     label: "Poster"
